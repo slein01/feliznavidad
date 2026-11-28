@@ -1926,3 +1926,66 @@ h2.rich-text__heading,
   .card--card .card__heading .full-unstyled-link { -webkit-line-clamp: 3; line-clamp: 3; hyphens: auto; }
   .card-wrapper .quick-add__submit { white-space: nowrap; padding-left: 1rem; padding-right: 1rem; }
 }
+
+/* ---- 3 voor 2-actie (fn-deal-*) ---------------------------------------------------- */
+.fn-deal-badge {
+  display: inline-block;
+  font-family: var(--fn-mono);
+  font-weight: 700; font-size: 1rem;
+  letter-spacing: .1em; text-transform: uppercase;
+  padding: .35rem .7rem; border-radius: 6px;
+  margin: 0 0 0 .4rem !important;
+  background: var(--fn-gold); color: var(--fn-ink);
+}
+.card__information > .fn-deal-badge:first-child { margin-left: 0 !important; }
+
+.fn-deal-banner {
+  display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap;
+  background: var(--fn-gold-soft); color: var(--fn-ink);
+  border: 2px dashed var(--fn-gold);
+  border-radius: 14px; padding: 1.2rem 1.6rem;
+  margin: 1.6rem 0 0;
+}
+.fn-deal-banner--product { margin: 0 0 1.6rem; }
+.fn-deal-banner__label {
+  flex: none;
+  font-family: var(--fn-display); font-weight: 800; font-size: 2rem; line-height: 1;
+  background: var(--fn-gold); color: var(--fn-ink);
+  padding: .6rem 1rem; border-radius: 999px; transform: rotate(-3deg);
+}
+.fn-deal-banner__text { margin: 0; font-size: 1.5rem; line-height: 1.45; flex: 1 1 22rem; }
+.fn-deal-banner__link { color: var(--fn-gold-ink); font-weight: 600; white-space: nowrap; }
+
+.fn-deal-cart {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--fn-gold-soft); border-radius: 10px;
+  padding: .9rem 1.2rem; margin: 1.2rem 0;
+}
+.fn-deal-cart__label {
+  flex: none; font-family: var(--fn-mono); font-weight: 700; font-size: 1rem;
+  letter-spacing: .1em; text-transform: uppercase;
+  background: var(--fn-gold); color: var(--fn-ink); padding: .3rem .6rem; border-radius: 6px;
+}
+.fn-deal-cart__msg { margin: 0; font-size: 1.4rem; line-height: 1.4; }
+.fn-deal-cart__msg strong { color: var(--fn-red); font-family: var(--fn-mono); }
+.fn-deal-cart__msg a { color: var(--fn-gold-ink); font-weight: 600; }
+.fn-deal-cart--done { background: var(--fn-green-soft); }
+.fn-deal-cart--done .fn-deal-cart__msg { color: #157a49; font-weight: 600; }
+.cart-drawer__shipbar .fn-deal-cart { margin-bottom: 0; }
+
+/* ---- Upsell in cart drawer (fn-upsell) ------------------------------------------------- */
+.fn-upsell { margin: 1.6rem 0 2rem; padding: 1.4rem; background: var(--fn-cream); border: 1px solid var(--fn-line); border-radius: 14px; }
+.fn-upsell__title { margin: 0 0 1rem; font-family: var(--fn-display); font-weight: 800; font-size: 1.6rem; color: var(--fn-ink); }
+.fn-upsell__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.fn-upsell__item { display: grid; grid-template-columns: 5.6rem 1fr auto; align-items: center; gap: 1rem; }
+.fn-upsell__media { display: block; width: 5.6rem; height: 5.6rem; border-radius: 10px; overflow: hidden; background: var(--fn-photo-bg); }
+.fn-upsell__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fn-upsell__info { min-width: 0; display: flex; flex-direction: column; gap: .2rem; }
+.fn-upsell__name { color: var(--fn-ink); text-decoration: none; font-size: 1.35rem; line-height: 1.3; font-weight: 600;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.fn-upsell__price { font-family: var(--fn-mono); color: var(--fn-red); font-size: 1.3rem; }
+.fn-upsell__hint { font-size: 1.1rem; color: var(--fn-green); font-weight: 600; }
+.fn-upsell__add { cursor: pointer; white-space: nowrap; font: inherit; font-size: 1.25rem; font-weight: 600;
+  padding: .7rem 1.1rem; border-radius: 999px; border: 2px solid var(--fn-ink); background: var(--fn-paper); color: var(--fn-ink); }
+.fn-upsell__add:hover { background: var(--fn-ink); color: var(--fn-paper); }
+.fn-upsell__add.is-loading { opacity: .5; cursor: progress; }

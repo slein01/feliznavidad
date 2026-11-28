@@ -10,6 +10,7 @@
 
 <script src="{{ 'cart.js' | asset_url }}" defer="defer"></script>
 <script src="{{ 'quantity-popover.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'fn-cart-upsell.js' | asset_url }}" defer="defer"></script>
 
 <style>
   .drawer {
@@ -75,7 +76,7 @@
         </button>
       </div>
       {%- if cart != empty -%}
-        <div class="cart-drawer__shipbar">{% render 'fn-shipping-progress', threshold: 25 %}</div>
+        <div class="cart-drawer__shipbar">{% render 'fn-shipping-progress', threshold: 25 %}{% render 'fn-deal-cart' %}</div>
       {%- endif -%}
       <cart-drawer-items
         {% if cart == empty %}
@@ -448,6 +449,7 @@
                   </tbody>
                 </table>
               </div>
+              {% render 'fn-cart-upsell', threshold: 25 %}
             {%- endif -%}
             <p id="CartDrawer-LiveRegionText" class="visually-hidden" role="status"></p>
             <p id="CartDrawer-LineItemStatus" class="visually-hidden" aria-hidden="true" role="status">
