@@ -57,3 +57,8 @@ De oude `image-banner` / `collection-list` / disabled `multicolumn` zijn eruit.
 - Aan/uit, collectie-handle, label en bannertekst: *Thema-instellingen → 3 voor 2-actie*.
 - De korting zelf staat niet in het thema: *Kortingen → Automatische korting → Koop X krijg Y*
   (koopt 2 uit Papieren ornamenten, krijgt 1 uit dezelfde collectie 100% korting, geen maximum per bestelling).
+
+## Upsell in winkelmand
+- `snippets/fn-cart-upsell.liquid` + `assets/fn-cart-upsell.js` — in de cart drawer tot 3 producten
+  zolang de bestelling onder €25 zit. Eerst producten die het gat in één keer dichten.
+  Aan/uit en bron-collectie onder Thema-instellingen → Upsell in winkelmand.

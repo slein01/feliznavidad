@@ -1972,3 +1972,20 @@ h2.rich-text__heading,
 .fn-deal-cart--done { background: var(--fn-green-soft); }
 .fn-deal-cart--done .fn-deal-cart__msg { color: #157a49; font-weight: 600; }
 .cart-drawer__shipbar .fn-deal-cart { margin-bottom: 0; }
+
+/* ---- Upsell in cart drawer (fn-upsell) ------------------------------------------------- */
+.fn-upsell { margin: 1.6rem 0 2rem; padding: 1.4rem; background: var(--fn-cream); border: 1px solid var(--fn-line); border-radius: 14px; }
+.fn-upsell__title { margin: 0 0 1rem; font-family: var(--fn-display); font-weight: 800; font-size: 1.6rem; color: var(--fn-ink); }
+.fn-upsell__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.fn-upsell__item { display: grid; grid-template-columns: 5.6rem 1fr auto; align-items: center; gap: 1rem; }
+.fn-upsell__media { display: block; width: 5.6rem; height: 5.6rem; border-radius: 10px; overflow: hidden; background: var(--fn-photo-bg); }
+.fn-upsell__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fn-upsell__info { min-width: 0; display: flex; flex-direction: column; gap: .2rem; }
+.fn-upsell__name { color: var(--fn-ink); text-decoration: none; font-size: 1.35rem; line-height: 1.3; font-weight: 600;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.fn-upsell__price { font-family: var(--fn-mono); color: var(--fn-red); font-size: 1.3rem; }
+.fn-upsell__hint { font-size: 1.1rem; color: var(--fn-green); font-weight: 600; }
+.fn-upsell__add { cursor: pointer; white-space: nowrap; font: inherit; font-size: 1.25rem; font-weight: 600;
+  padding: .7rem 1.1rem; border-radius: 999px; border: 2px solid var(--fn-ink); background: var(--fn-paper); color: var(--fn-ink); }
+.fn-upsell__add:hover { background: var(--fn-ink); color: var(--fn-paper); }
+.fn-upsell__add.is-loading { opacity: .5; cursor: progress; }

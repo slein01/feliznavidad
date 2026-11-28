@@ -1484,5 +1484,32 @@
         "default": "Doe er 3 in je mandje en betaal er maar 2. De goedkoopste krijg je cadeau."
       }
     ]
+  },
+  {
+    "name": "Upsell in winkelmand",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Toont in de cart drawer tot 3 producten zolang de klant onder de €25 voor gratis verzending zit. Eerst producten die het verschil in één keer goedmaken."
+      },
+      {
+        "type": "checkbox",
+        "id": "fn_upsell_enabled",
+        "label": "Upsell tonen",
+        "default": true
+      },
+      {
+        "type": "collection",
+        "id": "fn_upsell_collection",
+        "label": "Kies producten uit collectie",
+        "info": "Leeg = alle producten"
+      },
+      {
+        "type": "text",
+        "id": "fn_upsell_title",
+        "label": "Kop",
+        "default": "Maak je bestelling compleet"
+      }
+    ]
   }
 ]
