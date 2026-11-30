@@ -1,0 +1,24 @@
+{%- comment -%}
+  Melding in winkelmand en cart drawer voor de staffelkorting ("10% vanaf 4 hangers").
+  De korting zelf is een automatische korting in de Shopify-admin; dit snippet telt
+  alleen het aantal artikelen in de winkelmand en toont hoeveel er nog nodig zijn.
+{%- endcomment -%}
+{%- if settings.fn_volume_enabled and cart != empty -%}
+  {%- liquid
+    assign fn_min = settings.fn_volume_min_qty | default: 4
+    assign fn_pct = settings.fn_volume_percentage | default: 10
+    assign fn_rest = fn_min | minus: cart.item_count
+  -%}
+  <div class="fn-deal-cart fn-volume-cart{% if fn_rest <= 0 %} fn-deal-cart--done{% endif %}" role="status">
+    <span class="fn-deal-cart__label">{{ fn_pct }}% korting</span>
+    <p class="fn-deal-cart__msg">
+      {%- if fn_rest <= 0 -%}
+        Je krijgt {{ fn_pct }}% staffelkorting, die wordt bij het afrekenen verrekend.
+      {%- elsif fn_rest == 1 -%}
+        Voeg nog <strong>1</strong> hanger toe en je krijgt {{ fn_pct }}% korting op je hele bestelling.
+      {%- else -%}
+        Nog <strong>{{ fn_rest }}</strong> hangers erbij en je krijgt {{ fn_pct }}% korting op je hele bestelling.
+      {%- endif -%}
+    </p>
+  </div>
+{%- endif -%}

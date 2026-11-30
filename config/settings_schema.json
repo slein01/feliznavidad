@@ -1486,6 +1486,33 @@
     ]
   },
   {
+    "name": "Staffelkorting",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Alleen de melding in de winkelmand. De korting zelf staat in Kortingen → Automatische korting (\"10% korting vanaf 4 kersthangers\"). Pas aantal en percentage hier aan als je de korting wijzigt."
+      },
+      {
+        "type": "checkbox",
+        "id": "fn_volume_enabled",
+        "label": "Melding tonen",
+        "default": true
+      },
+      {
+        "type": "number",
+        "id": "fn_volume_min_qty",
+        "label": "Minimaal aantal artikelen",
+        "default": 4
+      },
+      {
+        "type": "number",
+        "id": "fn_volume_percentage",
+        "label": "Kortingspercentage",
+        "default": 10
+      }
+    ]
+  },
+  {
     "name": "Upsell in winkelmand",
     "settings": [
       {

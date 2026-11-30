@@ -62,3 +62,12 @@ De oude `image-banner` / `collection-list` / disabled `multicolumn` zijn eruit.
 - `snippets/fn-cart-upsell.liquid` + `assets/fn-cart-upsell.js` — in de cart drawer tot 3 producten
   zolang de bestelling onder €25 zit. Eerst producten die het gat in één keer dichten.
   Aan/uit en bron-collectie onder Thema-instellingen → Upsell in winkelmand.
+
+## Staffelkorting (10% vanaf 4 hangers)
+- `snippets/fn-volume-cart.liquid` — melding in drawer en winkelmand ("Nog 2 hangers erbij en je krijgt 10% korting").
+  Hergebruikt de stijl van `.fn-deal-cart`.
+- Aankondigingsbalk bovenaan de site (`sections/header-group.json`): "10% korting vanaf 4 kersthangers · gratis verzending vanaf €25".
+  Tekst aanpassen kan in de thema-editor onder Koptekst → Aankondigingsbalk.
+- Aan/uit, minimaal aantal en percentage: *Thema-instellingen → Staffelkorting*.
+- De korting zelf staat niet in het thema: *Kortingen → Automatische korting → "10% korting vanaf 4 kersthangers"*.
+  Combineert niet met de 3 voor 2-actie; Shopify geeft bij het afrekenen automatisch de voordeligste.
