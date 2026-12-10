@@ -63,11 +63,13 @@ De oude `image-banner` / `collection-list` / disabled `multicolumn` zijn eruit.
   zolang de bestelling onder €25 zit. Eerst producten die het gat in één keer dichten.
   Aan/uit en bron-collectie onder Thema-instellingen → Upsell in winkelmand.
 
-## Staffelkorting (10% vanaf 4 hangers)
-- `snippets/fn-volume-cart.liquid` — melding in drawer en winkelmand ("Nog 2 hangers erbij en je krijgt 10% korting").
+## Staffelkorting (Kerstdeal: 15% vanaf 2 hangers, t/m 24 december)
+- `snippets/fn-volume-cart.liquid` — melding in drawer en winkelmand ("Voeg nog 1 hanger toe en je krijgt 15% korting").
   Hergebruikt de stijl van `.fn-deal-cart`.
-- Aankondigingsbalk bovenaan de site (`sections/header-group.json`): "10% korting vanaf 4 kersthangers · gratis verzending vanaf €25".
+- Aankondigingsbalk bovenaan de site (`sections/header-group.json`): "Kerstdeal: 15% korting vanaf 2 hangers, t/m 24 december".
   Tekst aanpassen kan in de thema-editor onder Koptekst → Aankondigingsbalk.
 - Aan/uit, minimaal aantal en percentage: *Thema-instellingen → Staffelkorting*.
-- De korting zelf staat niet in het thema: *Kortingen → Automatische korting → "10% korting vanaf 4 kersthangers"*.
-  Combineert niet met de 3 voor 2-actie; Shopify geeft bij het afrekenen automatisch de voordeligste.
+- De korting zelf staat niet in het thema: *Kortingen → Automatische korting → "Kerstdeal: 15% korting vanaf 2 kersthangers"*
+  (alle producten, vanaf 2 stuks, loopt tot 24 december 23:59, combineert met gratis verzending).
+- De 3 voor 2-actie en de oude 10% vanaf 4 staan sinds 10 december uit; de 3 voor 2-weergave staat standaard uit
+  (*Thema-instellingen → 3 voor 2-actie → Actie tonen*).

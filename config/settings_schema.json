@@ -1463,7 +1463,7 @@
         "type": "checkbox",
         "id": "fn_deal_enabled",
         "label": "Actie tonen",
-        "default": true
+        "default": false
       },
       {
         "type": "text",
@@ -1490,7 +1490,7 @@
     "settings": [
       {
         "type": "paragraph",
-        "content": "Alleen de melding in de winkelmand. De korting zelf staat in Kortingen → Automatische korting (\"10% korting vanaf 4 kersthangers\"). Pas aantal en percentage hier aan als je de korting wijzigt."
+        "content": "Alleen de melding in de winkelmand. De korting zelf staat in Kortingen → Automatische korting (\"Kerstdeal: 15% korting vanaf 2 kersthangers\"). Pas aantal en percentage hier aan als je de korting wijzigt."
       },
       {
         "type": "checkbox",
@@ -1502,13 +1502,13 @@
         "type": "number",
         "id": "fn_volume_min_qty",
         "label": "Minimaal aantal artikelen",
-        "default": 4
+        "default": 2
       },
       {
         "type": "number",
         "id": "fn_volume_percentage",
         "label": "Kortingspercentage",
-        "default": 10
+        "default": 15
       }
     ]
   },
