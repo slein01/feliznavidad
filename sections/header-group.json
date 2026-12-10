@@ -17,7 +17,7 @@
         "staffelkorting": {
           "type": "announcement",
           "settings": {
-            "text": "Kerstdeal: 15% korting vanaf 2 hangers, t/m 24 december\"",
+            "text": "Kerstdeal: 15% korting vanaf 2 hangers, t/m 24 december",
             "link": "shopify://collections/all"
           }
         }
